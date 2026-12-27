@@ -80,14 +80,3 @@ The following are not implemented or verified in the current scope: streaming in
 
 The source data is synthetic and was generated for learning and portfolio purposes. It does not represent real customers or transactions.
 
-## Documentation roadmap
-
-| File |                         Purpose                                     | Status |
-|---   |---                                                                  |---     |
-| `README.md` | Project overview, architecture summary, and verified results | Complete |
-| `docs/architecture.md` | Detailed pipeline architecture and layer boundaries | Planned |
-| `docs/data-ingestion.md` | Bronze ingestion process and input schemas | Planned |
-| `docs/data-quality.md` | Silver validation rules, deduplication, and quarantine | Planned |
-| `docs/data-transformation.md` | Gold transformation logic and business metrics | Planned |
-| `docs/data-model.md` | Tables, schemas, keys, and relationships | Planned |
-| `docs/decisions.md` | Engineering decisions, trade-offs, and challenges | Planned |
