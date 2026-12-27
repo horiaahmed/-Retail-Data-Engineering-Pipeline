@@ -82,8 +82,8 @@ The source data is synthetic and was generated for learning and portfolio purpos
 
 ## Documentation roadmap
 
-| File | Purpose | Status |
-|---|---|---|
+| File |                         Purpose                                     | Status |
+|---   |---                                                                  |---     |
 | `README.md` | Project overview, architecture summary, and verified results | Complete |
 | `docs/architecture.md` | Detailed pipeline architecture and layer boundaries | Planned |
 | `docs/data-ingestion.md` | Bronze ingestion process and input schemas | Planned |
